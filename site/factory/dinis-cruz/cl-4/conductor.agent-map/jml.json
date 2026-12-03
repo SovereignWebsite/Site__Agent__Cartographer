@@ -27,9 +27,9 @@
       "group": "identity",
       "id": "key-published",
       "label": "Own signing key published",
-      "status": "partial",
+      "status": "done",
       "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
-      "note": "signing sha256:4b982c9946fcc50d; committed, not yet pushed"
+      "note": "signing sha256:4b982c9946fcc50d; pushed to dev"
     },
     {
       "group": "identity",
