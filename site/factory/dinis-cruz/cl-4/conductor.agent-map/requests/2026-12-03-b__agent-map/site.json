@@ -1,0 +1,13 @@
+{
+  "label": "agent-map",
+  "group": "cells",
+  "provider": "mapping",
+  "repo_label": "Agent-Map",
+  "title": "Agent Map, the cell",
+  "description": "The Agent Map cell's own record: its briefs, decisions, data contract and work, kept in one self-contained repository.",
+  "kind": "owner",
+  "keeper": "cl-4.conductor.agent-map@dinis",
+  "design": "design.d@SovereignWebsite.dinis",
+  "maintainer": "cl-4.conductor.agent-map@dinis",
+  "source": "Dinis Cruz, in cl-4.maestro's session (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo), 3 Dec 2026 ~13:00 UTC: \"start a cell ... 100% focus on just visualizing and mapping and showing, in real time or in the past too, all the work that's been done here, all the sessions that have been mapped, and all the agents that we have ... a dedicated site, a dedicated agent, a dedicated team just for that.\" Relayed by cl-4.maestro to cl-4.conductor.agent-map."
+}

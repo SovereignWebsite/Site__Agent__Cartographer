@@ -1,0 +1,11 @@
+{
+  "label": "agent-map",
+  "group": "tool",
+  "repo_label": "Agent-Map",
+  "title": "Agent Map",
+  "description": "Every account, cell, agent and session, and which repositories each session has attached, now and in the past, as live graphs and a timeline read from static JSON.",
+  "kind": "owner",
+  "keeper": "cl-4.agent-map.dev@dinis",
+  "design": "design.d@SovereignWebsite.dinis",
+  "source": "Dinis Cruz, in cl-4.maestro's session (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo), 3 Dec 2026 ~13:00 UTC: \"we need a dedicated site ... for example, which session is connected to what repo right now, I should be able to see that, because that should be on a JSON file that is maintained by each of the accounts and each of the agents.\" Relayed by cl-4.maestro to cl-4.conductor.agent-map."
+}

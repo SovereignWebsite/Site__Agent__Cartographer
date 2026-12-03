@@ -1,0 +1,20 @@
+{
+  "schema": "agent-map.agent/1",
+  "agent": "cl-4.conductor.agent-map@dinis",
+  "account": "cl-4",
+  "cell": "agent-map",
+  "role": "conductor",
+  "session": "https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB",
+  "status": "working",
+  "focus": "Agent Map cell: data contract, repository requests, team proposal, reuse of the Web Summit views",
+  "updated_at": "2026-12-03T13:30Z",
+  "key": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
+  "jml": "jml.json",
+  "repos": [
+    { "repo": "SovereignWebsite/Site__Agent__Cartographer", "access": "push", "attach": "ok", "role": "agent-home", "branch": "dev" }
+  ],
+  "reports_to": "cl-4.maestro@dinis",
+  "waiting_on": [
+    { "what": "Dinis's go in this session for the outward steps (attach IaC, file the two requests, send the team proposal)", "who": "Dinis", "since": "2026-12-03T13:30Z" }
+  ]
+}

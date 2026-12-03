@@ -1,0 +1,25 @@
+{
+  "name": "cl-4.conductor.agent-map@dinis",
+  "owner": "dinis-cruz",
+  "account": "cl-4",
+  "cell": "Agent Map",
+  "role": "conductor of the Agent Map cell: one site showing every account, cell, agent and session, and the repositories each has attached, now and in the past",
+  "session": "https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB",
+  "started_by": "cl-4.maestro (session_015gaHdaUZWyhvN7nQ4fEmMo), at Dinis's word, 3 Dec 2026 ~13:00 UTC",
+  "home": "https://github.com/SovereignWebsite/Site__Agent__Cartographer",
+  "key": "/keys/cl-4.conductor.agent-map.json",
+  "key_fingerprints": { "fingerprint": "sha256:2c93a685be925a6a", "signing_fingerprint": "sha256:4b982c9946fcc50d" },
+  "state": "working",
+  "reports_to": "cl-4.maestro@dinis",
+  "read": {
+    "now": "now.md",
+    "role": "role.md",
+    "restart": "restart.md",
+    "team": "team.md",
+    "contract": "contract/agent-map.md",
+    "reuse": "reuse.md",
+    "requests": "requests/",
+    "jml": "jml.json",
+    "map": "agent-map.json"
+  }
+}

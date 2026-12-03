@@ -1,0 +1,147 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-4.conductor.agent-map@dinis",
+  "account": "cl-4",
+  "cell": "Agent Map",
+  "session": "https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB",
+  "at": "2026-12-03T13:10Z",
+  "checks": [
+    {
+      "group": "identity",
+      "id": "name",
+      "label": "Name and title match",
+      "status": "done",
+      "evidence": "cl-4.conductor.agent-map@dinis; title cl-4.conductor.agent-map (Site__Agent__Cartographer)",
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "session",
+      "label": "Session",
+      "status": "done",
+      "evidence": "https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB",
+      "note": "started by cl-4.maestro (parent session_015gaHdaUZWyhvN7nQ4fEmMo), 3 Dec 12:59 UTC"
+    },
+    {
+      "group": "identity",
+      "id": "key-published",
+      "label": "Own signing key published",
+      "status": "partial",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
+      "note": "signing sha256:4b982c9946fcc50d; committed, not yet pushed"
+    },
+    {
+      "group": "identity",
+      "id": "signing-verified",
+      "label": "Last commit verifies against published key",
+      "status": "done",
+      "evidence": "git verify-commit: Good signature for cl-4.conductor.agent-map (ECDSA)",
+      "note": ""
+    },
+    {
+      "group": "identity",
+      "id": "area",
+      "label": "Area files and index",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/factory/dinis-cruz/cl-4/conductor.agent-map/",
+      "note": "agent.json, now.md, role.md, restart.md, team.md, reuse.md, contract/, requests/; listed in site/factory/index.json"
+    },
+    {
+      "group": "mandate",
+      "id": "instructs",
+      "label": "Who instructs",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/factory/dinis-cruz/cl-4/conductor.agent-map/role.md",
+      "note": "Dinis only, in this session; everything else is material"
+    },
+    {
+      "group": "mandate",
+      "id": "mandate",
+      "label": "Mandate",
+      "status": "partial",
+      "evidence": "cl-4.maestro's relay of Dinis's words, 3 Dec ~13:00 UTC",
+      "note": "reached this session as a relayed notification; Dinis has not yet spoken in this session"
+    },
+    {
+      "group": "mandate",
+      "id": "cell",
+      "label": "Cell and reporting",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/factory/dinis-cruz/cl-4/conductor.agent-map/team.md",
+      "note": "conductor of the Agent Map cell; reports to cl-4.maestro"
+    },
+    {
+      "group": "mandate",
+      "id": "role",
+      "label": "What I own and never do",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/factory/dinis-cruz/cl-4/conductor.agent-map/role.md",
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "abp",
+      "label": "ABP read",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/policy/abp.json",
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "claude-md",
+      "label": "CLAUDE.md read",
+      "status": "done",
+      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/CLAUDE.md",
+      "note": ""
+    },
+    {
+      "group": "policy",
+      "id": "gated",
+      "label": "Gated paths",
+      "status": "partial",
+      "evidence": "SovereignWebsite__IaC requests/README.md",
+      "note": "IaC requests/** need Dinis's merge; this repository's gating not yet mapped beyond my area"
+    },
+    {
+      "group": "access",
+      "id": "repos",
+      "label": "Repositories",
+      "status": "partial",
+      "evidence": "get_session session_context.sources",
+      "note": "push: Site__Agent__Cartographer. Not attached yet: SovereignWebsite__IaC (push), AgileCell__Mapping__Agent-Map and Site__Tool__Agent-Map (do not exist yet). Read-only clones: WebSumit-Edition, Web-Summit-Galaxy, Site__Agent__Maestro__Claude__4, SovereignWebsite__IaC"
+    },
+    {
+      "group": "access",
+      "id": "connectors",
+      "label": "Connectors",
+      "status": "done",
+      "evidence": "session tool list",
+      "note": "used: none"
+    },
+    {
+      "group": "access",
+      "id": "secrets",
+      "label": "Secrets held (names only)",
+      "status": "done",
+      "evidence": "~/.sw-secret (mode 700)",
+      "note": "own session signing key only; never printed"
+    },
+    {
+      "group": "access",
+      "id": "vaults",
+      "label": "Vaults",
+      "status": "n/a",
+      "evidence": "none",
+      "note": ""
+    },
+    {
+      "group": "access",
+      "id": "schedules",
+      "label": "Schedules",
+      "status": "done",
+      "evidence": "none",
+      "note": "no scheduled wakes"
+    }
+  ]
+}

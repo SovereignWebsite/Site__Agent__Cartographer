@@ -9,6 +9,12 @@
           "agent": "d.cartographer",
           "area": "dinis-cruz/account-d/",
           "agent_json": "dinis-cruz/account-d/agent.json"
+        },
+        {
+          "account": "cl-4",
+          "agent": "cl-4.conductor.agent-map",
+          "area": "dinis-cruz/cl-4/conductor.agent-map/",
+          "agent_json": "dinis-cruz/cl-4/conductor.agent-map/agent.json"
         }
       ]
     }
