@@ -40,6 +40,10 @@ The account file is the maestro's view from the platform; the agent file is the 
       "created_at": "2026-12-03T12:59:54Z",
       "updated_at": "2026-12-03T13:30:00Z",
       "parent_session": "session_015gaHdaUZWyhvN7nQ4fEmMo",
+      "configured_model": "claude-opus-5-5",
+      "last_served_model": "claude-opus-5-5",
+      "key": { "status": "active", "file": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
+               "fingerprint": "sha256:2c93a685be925a6a", "signing_fingerprint": "sha256:4b982c9946fcc50d" },
       "repos": [
         { "repo": "SovereignWebsite/Site__Agent__Cartographer", "access": "push", "attach": "ok", "role": "agent-home" }
       ],
@@ -56,6 +60,9 @@ Field rules:
 - `repos[].access`: `push` or `read`. `attach`: `ok`, `refused` (add_repo refused; the refusal text goes to the maestro, not here), `pending`. `role`: `agent-home`, `work`, `cell`, `reference`.
 - `repos` comes from `get_session`'s `session_context.sources` plus repositories attached later with add_repo. Where the platform does not show the access level, the agent file is the source and the account file says `"access": "unknown"`.
 - `agent`, `cell` and `role` come from the cells list (`cells.md`); a session with no cell has `"cell": null` and is shown as "outside the cells".
+- `configured_model` and `last_served_model`: from `get_session` (`configured_model`, `external_metadata.last_served_model`), copied as given. The map shows the family (Opus, Sonnet, Haiku) and flags a session whose served model differs from its configured one (a fallback).
+- `parent_session`: from `get_session`'s `parent_session_id`. The map draws the lineage as a tree: maestro, then conductors, then cell sessions. `null` for a session started by a person.
+- `key`: the session's own signing key: `status` `active`, `superseded` or `retired`, the link to its published public file, its fingerprints, and `retired_at` once retired. A key stays in the file after its session is archived, marked `retired`, so retired keys remain visible (Dinis, relayed by cl-4.maestro, 3 Dec).
 - Times in UTC, ISO 8601, from the platform or `date -u`.
 
 ## agent-map.agent/1
@@ -71,7 +78,9 @@ Field rules:
   "status": "working",
   "focus": "Agent Map cell: data contract, repository requests, team proposal",
   "updated_at": "2026-12-03T13:30Z",
-  "key": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
+  "key": { "status": "active", "file": "https://github.com/SovereignWebsite/Site__Agent__Cartographer/blob/dev/site/keys/cl-4.conductor.agent-map.json",
+           "signing_fingerprint": "sha256:4b982c9946fcc50d" },
+  "model": "claude-opus-5-5",
   "jml": "jml.json",
   "repos": [
     { "repo": "SovereignWebsite/Site__Agent__Cartographer", "access": "push", "attach": "ok", "role": "agent-home" }

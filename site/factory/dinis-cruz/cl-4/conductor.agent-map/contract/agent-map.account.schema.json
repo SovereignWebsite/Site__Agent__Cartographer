@@ -183,6 +183,47 @@
      },
      "jml": {
       "type": "string"
+     },
+     "configured_model": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "last_served_model": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "key": {
+      "type": "object",
+      "required": [
+       "status",
+       "file"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "status": {
+        "enum": [
+         "active",
+         "superseded",
+         "retired"
+        ]
+       },
+       "file": {
+        "type": "string"
+       },
+       "fingerprint": {
+        "type": "string"
+       },
+       "signing_fingerprint": {
+        "type": "string"
+       },
+       "retired_at": {
+        "type": "string"
+       }
+      }
      }
     }
    }

@@ -60,7 +60,40 @@
    "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2}(\\.\\d+)?)?Z$"
   },
   "key": {
-   "type": "string"
+   "oneOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "object",
+     "required": [
+      "status",
+      "file"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "status": {
+       "enum": [
+        "active",
+        "superseded",
+        "retired"
+       ]
+      },
+      "file": {
+       "type": "string"
+      },
+      "fingerprint": {
+       "type": "string"
+      },
+      "signing_fingerprint": {
+       "type": "string"
+      },
+      "retired_at": {
+       "type": "string"
+      }
+     }
+    }
+   ]
   },
   "jml": {
    "type": "string"
@@ -131,6 +164,12 @@
      }
     }
    }
+  },
+  "model": {
+   "type": [
+    "string",
+    "null"
+   ]
   }
  }
 }
